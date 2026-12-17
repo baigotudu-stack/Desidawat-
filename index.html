@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desi Dawat</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #fff8e7; color: #333; }
+    header { background: #8b0000; color: #ffd700; text-align: center; padding: 30px 10px; }
+    header h1 { margin: 0; font-size: 36px; }
+    header p { margin: 8px 0 0; color: #fff; }
+    h2 { text-align: center; color: #8b0000; margin-top: 30px; }
+    .menu, .booking, .location { max-width: 500px; margin: 0 auto; padding: 10px 20px 20px; }
+    .card { background: #fff; border-left: 6px solid #ffd700; border-radius: 8px; padding: 15px; margin: 12px 0; display: flex; justify-content: space-between; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    .name { font-weight: bold; font-size: 18px; }
+    .price { color: #8b0000; font-weight: bold; font-size: 18px; }
+    form { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    label { display: block; margin-top: 12px; font-weight: bold; }
+    input { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 16px; }
+    button { width: 100%; margin-top: 20px; padding: 12px; background: #8b0000; color: #ffd700; border: none; border-radius: 6px; font-size: 18px; font-weight: bold; }
+    #thanks { display: none; text-align: center; color: #8b0000; font-weight: bold; font-size: 18px; padding: 20px; }
+    .info { background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); line-height: 1.8; }
+    .maplink { display: block; margin-top: 15px; padding: 12px; background: #8b0000; color: #ffd700; text-align: center; text-decoration: none; border-radius: 6px; font-size: 18px; font-weight: bold; }
+    footer { text-align: center; padding: 20px; color: #8b0000; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Desi Dawat</h1>
+    <p>Best food in town</p>
+  </header>
+  <h2>Our Menu</h2>
+  <div class="menu">
+    <div class="card"><span class="name">Paneer Tikka</span><span class="price">₹200</span></div>
+    <div class="card"><span class="name">Dal Makhani</span><span class="price">₹150</span></div>
+    <div class="card"><span class="name">Butter Naan</span><span class="price">₹40</span></div>
+  </div>
+  <h2>Book a Table</h2>
+  <div class="booking">
+    <form id="bookform" onsubmit="event.preventDefault(); this.style.display='none'; document.getElementById('thanks').style.display='block';">
+      <label>Name</label>
+      <input type="text" required>
+      <label>Phone</label>
+      <input type="tel" required>
+      <label>Date</label>
+      <input type="date" required>
+      <label>Time</label>
+      <input type="time" required>
+      <label>Number of people</label>
+      <input type="number" min="1" required>
+      <button type="submit">Book Now</button>
+    </form>
+    <div id="thanks">Thank you! Your table request has been received.</div>
+  </div>
+  <h2>Find Us</h2>
+  <div class="location">
+    <div class="info">
+      <b>Address:</b> 12, Main Market Road, Your City<br>
+      <b>Phone:</b> 98765 43210<br>
+      <b>Open:</b> 11 AM to 11 PM, every day
+      <a class="maplink" href="https://www.google.com/maps/search/restaurant" target="_blank">Open in Maps</a>
+    </div>
+  </div>
+  <footer>Desi Dawat, made with love</footer>
+</body>
+</html>
